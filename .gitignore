@@ -1,0 +1,12 @@
+# Never commit secrets or local data
+*.env
+.env*
+*.key
+*.pem
+secrets*
+node_modules/
+__pycache__/
+*.log
+*.hx-backup
+.DS_Store
+Thumbs.db

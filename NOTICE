@@ -1,0 +1,10 @@
+AI Hub Extras
+Copyright 2026 AI Hub Extras contributors
+
+This is an unofficial add-on pack for Ferdium (https://github.com/ferdium/ferdium-app).
+It is not made, endorsed or supported by the Ferdium project.
+Ferdium is licensed under the Apache License 2.0; "Ferdium" and its logo belong to their owners.
+
+The pack does not include any Ferdium code. Its installer edits one file (index.html)
+inside app.asar, in your own copy of Ferdium, and updates its integrity hash
+(also stored in Ferdium.exe on Windows). It keeps the original files so they can be put back.
